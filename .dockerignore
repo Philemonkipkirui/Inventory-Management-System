@@ -1,0 +1,12 @@
+.git
+.venv
+node_modules
+.scratch
+.agents
+.github
+.vscode
+playwright-report
+test-results
+dist
+__pycache__
+*.py[cod]
